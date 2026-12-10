@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409672530499",
+    "project_id": "freshapp-47355",
+    "storage_bucket": "freshapp-47355.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409672530499:android:a447b42c82adbeb7a2b2f6",
+        "android_client_info": {
+          "package_name": "com.example.freshapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoWcsWKDf7gZg69b7DnBkEOHqd54vI2Vw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
